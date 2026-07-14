@@ -1,0 +1,2243 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>
+      VFIT LEGACY — Elite Personal Trainer &amp; Online Fitness Coaching
+    </title>
+    <meta
+      name="description"
+      content="VFIT LEGACY is a premium online fitness coaching studio. Personal trainer led fat loss, hypertrophy and 1-on-1 elite mentorship programs built to help you build your legacy."
+    />
+    <meta
+      name="keywords"
+      content="Gym, Personal Trainer, Online Fitness Coaching, Bodybuilding, Fat Loss, Muscle Gain, VFIT LEGACY"
+    />
+    <meta name="theme-color" content="#000000" />
+    <meta name="author" content="VFIT LEGACY" />
+
+    <meta
+      property="og:title"
+      content="VFIT LEGACY — Build Your Legacy. Defy Limits."
+    />
+    <meta
+      property="og:description"
+      content="Elite online fitness coaching, personalized nutrition and 24/7 coach access. Transform with VFIT LEGACY."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/vfit/logo.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="VFIT LEGACY — Build Your Legacy. Defy Limits."
+    />
+    <meta
+      name="twitter:description"
+      content="Elite online fitness coaching that engineers transformation."
+    />
+    <meta name="twitter:image" content="/vfit/logo.jpg" />
+    <link rel="canonical" href="/vfit.html" />
+
+    <!-- Custom SVG favicon: dumbbell + bicep -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="%23000"/><g fill="none" stroke="%23FFD700" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 30c6-10 22-10 28 0"/><path d="M22 34c4 8 16 8 20 0"/></g><g fill="%23FFD700"><rect x="6" y="28" width="4" height="10" rx="1"/><rect x="54" y="28" width="4" height="10" rx="1"/><rect x="10" y="30" width="4" height="6"/><rect x="50" y="30" width="4" height="6"/></g></svg>'
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Outfit:wght@400;500;700;900&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              gold: "#FFD700",
+              ink: "#000000",
+              bone: "#FFFFFF",
+              slate: "#0a0a0a",
+            },
+            fontFamily: {
+              display: ["Syne", "Outfit", "system-ui", "sans-serif"],
+              head: ["Outfit", "system-ui", "sans-serif"],
+              body: ["Inter", "system-ui", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <!-- JSON-LD -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": ["LocalBusiness", "SportsClub", "HealthAndBeautyBusiness"],
+        "name": "VFIT LEGACY",
+        "image": "/vfit/logo.jpg",
+        "url": "/vfit.html",
+        "telephone": "+1-000-000-0000",
+        "priceRange": "$$$",
+        "description": "Elite online fitness coaching, personal training and bodybuilding mentorship.",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Elite Ave 1",
+          "addressLocality": "Toronto",
+          "addressRegion": "ON",
+          "postalCode": "M5V 1A1",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 43.6532,
+          "longitude": -79.3832
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "05:00",
+            "closes": "23:00"
+          }
+        ],
+        "sameAs": [
+          "https://instagram.com/",
+          "https://tiktok.com/",
+          "https://youtube.com/",
+          "https://wa.me/"
+        ],
+        "makesOffer": [
+          { "@type": "Offer", "name": "Legacy Shred" },
+          { "@type": "Offer", "name": "Hypertrophy Blueprint" },
+          { "@type": "Offer", "name": "1-on-1 Elite Mentorship" }
+        ]
+      }
+    </script>
+
+    <style>
+      :root {
+        --gold: #ffd700;
+        --gold-2: #f5c400;
+        --ink: #000000;
+        --slate: #0a0a0a;
+        --panel: #0f0f10;
+        --bone: #ffffff;
+        --muted: #8a8a90;
+        --border: rgba(255, 215, 0, 0.18);
+      }
+      html,
+      body {
+        background: var(--ink);
+        color: var(--bone);
+      }
+      body {
+        font-family: "Inter", system-ui, sans-serif;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+      .font-display {
+        font-family: "Syne", "Outfit", sans-serif;
+        letter-spacing: -0.02em;
+      }
+      .font-head {
+        font-family: "Outfit", sans-serif;
+      }
+
+      /* Scrollbar */
+      ::-webkit-scrollbar {
+        width: 10px;
+        height: 10px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #050505;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: linear-gradient(180deg, #ffd700, #8a6f00);
+        border-radius: 8px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #ffd700;
+      }
+      html {
+        scrollbar-color: #ffd700 #050505;
+        scrollbar-width: thin;
+      }
+
+      /* Grid backdrop */
+      .grid-bg {
+        background-image:
+          radial-gradient(
+            circle at 20% 10%,
+            rgba(255, 215, 0, 0.1),
+            transparent 40%
+          ),
+          radial-gradient(
+            circle at 80% 90%,
+            rgba(255, 215, 0, 0.08),
+            transparent 45%
+          ),
+          linear-gradient(transparent 95%, rgba(255, 215, 0, 0.12) 95%),
+          linear-gradient(90deg, transparent 95%, rgba(255, 215, 0, 0.12) 95%);
+        background-size:
+          auto,
+          auto,
+          42px 42px,
+          42px 42px;
+      }
+      .noise::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        opacity: 0.05;
+        mix-blend-mode: overlay;
+        background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='n'><feTurbulence baseFrequency='0.9' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.6'/></svg>");
+      }
+
+      /* Frosted nav */
+      .glass {
+        background: color-mix(in oklab, #000 65%, transparent);
+        backdrop-filter: saturate(160%) blur(14px);
+        border-bottom: 1px solid var(--border);
+      }
+
+      /* Buttons */
+      .btn-gold {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.6rem;
+        padding: 0.95rem 1.6rem;
+        border-radius: 999px;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+        color: #111;
+        background: linear-gradient(135deg, #ffe55c, #ffd700 40%, #b58900);
+        box-shadow:
+          0 0 0 1px rgba(255, 215, 0, 0.5),
+          0 10px 40px -10px rgba(255, 215, 0, 0.55),
+          inset 0 0 20px rgba(255, 255, 255, 0.25);
+        transition:
+          transform 0.25s ease,
+          box-shadow 0.25s ease,
+          filter 0.25s ease;
+        will-change: transform;
+      }
+      .btn-gold:hover {
+        filter: brightness(1.08);
+        box-shadow:
+          0 0 0 1px #ffd700,
+          0 20px 60px -10px rgba(255, 215, 0, 0.7),
+          inset 0 0 24px rgba(255, 255, 255, 0.35);
+      }
+      .btn-gold:focus-visible {
+        outline: 2px solid #fff;
+        outline-offset: 3px;
+      }
+      .btn-gold:active {
+        transform: translateY(1px) scale(0.99);
+      }
+      .btn-gold[disabled] {
+        opacity: 0.5;
+        pointer-events: none;
+        filter: grayscale(0.5);
+      }
+
+      .btn-ghost {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.9rem 1.4rem;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        color: #fff;
+        background: rgba(255, 255, 255, 0.03);
+        transition: all 0.25s ease;
+        font-weight: 600;
+      }
+      .btn-ghost:hover {
+        border-color: var(--gold);
+        color: var(--gold);
+        background: rgba(255, 215, 0, 0.05);
+      }
+      .btn-ghost:focus-visible {
+        outline: 2px solid var(--gold);
+        outline-offset: 3px;
+      }
+
+      /* Cursor glow behind cards */
+      .glow-card {
+        position: relative;
+        isolation: isolate;
+        overflow: hidden;
+        background: linear-gradient(180deg, #0d0d0e, #060606);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 22px;
+        transition:
+          border-color 0.3s ease,
+          transform 0.3s ease;
+      }
+      .glow-card::before {
+        content: "";
+        position: absolute;
+        inset: -1px;
+        border-radius: inherit;
+        pointer-events: none;
+        background: radial-gradient(
+          400px circle at var(--mx, 50%) var(--my, 50%),
+          rgba(255, 215, 0, 0.18),
+          transparent 40%
+        );
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        z-index: 0;
+      }
+      .glow-card:hover {
+        border-color: rgba(255, 215, 0, 0.35);
+      }
+      .glow-card:hover::before {
+        opacity: 1;
+      }
+      .glow-card > * {
+        position: relative;
+        z-index: 1;
+      }
+
+      /* Tilt */
+      .tilt {
+        transform-style: preserve-3d;
+        transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+      .tilt-inner {
+        transform: translateZ(30px);
+      }
+
+      /* Nav letter spread */
+      .nav-link {
+        position: relative;
+        display: inline-block;
+        padding: 0.4rem 0.2rem;
+        color: #dcdcdc;
+        font-weight: 500;
+      }
+      .nav-link .l {
+        display: inline-block;
+        transition:
+          transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
+          color 0.3s;
+      }
+      .nav-link:hover .l {
+        color: var(--gold);
+      }
+      .nav-link:hover .l:nth-child(1) {
+        transform: translateX(-2px);
+      }
+      .nav-link:hover .l:nth-child(2) {
+        transform: translateX(-1px);
+      }
+      .nav-link:hover .l:nth-child(4) {
+        transform: translateX(1px);
+      }
+      .nav-link:hover .l:nth-child(5) {
+        transform: translateX(2px);
+      }
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: -4px;
+        height: 2px;
+        background: var(--gold);
+        transform: scaleX(0);
+        transform-origin: right;
+        transition: transform 0.35s ease;
+      }
+      .nav-link:hover::after,
+      .nav-link[aria-current="page"]::after {
+        transform: scaleX(1);
+        transform-origin: left;
+      }
+      .nav-link[aria-current="page"] {
+        color: var(--gold);
+      }
+
+      /* Hamburger */
+      .hburger {
+        width: 26px;
+        height: 18px;
+        position: relative;
+      }
+      .hburger span {
+        position: absolute;
+        left: 0;
+        right: 0;
+        height: 2px;
+        background: #fff;
+        border-radius: 2px;
+        transition: all 0.35s ease;
+      }
+      .hburger span:nth-child(1) {
+        top: 0;
+      }
+      .hburger span:nth-child(2) {
+        top: 8px;
+      }
+      .hburger span:nth-child(3) {
+        top: 16px;
+      }
+      .hburger.open span:nth-child(1) {
+        top: 8px;
+        transform: rotate(45deg);
+        background: var(--gold);
+      }
+      .hburger.open span:nth-child(2) {
+        opacity: 0;
+      }
+      .hburger.open span:nth-child(3) {
+        top: 8px;
+        transform: rotate(-45deg);
+        background: var(--gold);
+      }
+
+      /* Page routing */
+      .page {
+        display: none;
+        opacity: 0;
+        transform: scale(0.985);
+      }
+      .page.active {
+        display: block;
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      /* Gold gradient text */
+      .text-gold-grad {
+        background: linear-gradient(
+          180deg,
+          #fff9c4 0%,
+          #ffd700 40%,
+          #a17c00 100%
+        );
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+
+      /* Ba slider */
+      .ba {
+        position: relative;
+        overflow: hidden;
+        border-radius: 20px;
+        user-select: none;
+        touch-action: none;
+      }
+      .ba img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        pointer-events: none;
+      }
+      .ba .after {
+        position: absolute;
+        inset: 0;
+        clip-path: inset(0 0 0 var(--pos, 50%));
+      }
+      .ba .handle {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: var(--pos, 50%);
+        width: 2px;
+        background: var(--gold);
+        box-shadow: 0 0 20px rgba(255, 215, 0, 0.7);
+      }
+      .ba .knob {
+        position: absolute;
+        top: 50%;
+        left: var(--pos, 50%);
+        transform: translate(-50%, -50%);
+        width: 44px;
+        height: 44px;
+        border-radius: 999px;
+        background: #000;
+        border: 2px solid var(--gold);
+        display: grid;
+        place-items: center;
+        box-shadow: 0 0 30px rgba(255, 215, 0, 0.6);
+        cursor: ew-resize;
+        color: var(--gold);
+        font-weight: 800;
+      }
+      .ba .badge {
+        position: absolute;
+        top: 14px;
+        padding: 0.3rem 0.7rem;
+        border-radius: 999px;
+        font-size: 0.7rem;
+        letter-spacing: 0.15em;
+        font-weight: 700;
+        background: rgba(0, 0, 0, 0.7);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        color: #fff;
+      }
+      .ba .badge.left {
+        left: 14px;
+      }
+      .ba .badge.right {
+        right: 14px;
+        color: var(--gold);
+        border-color: var(--gold);
+      }
+
+      /* Toast */
+      .toast {
+        position: fixed;
+        bottom: 24px;
+        left: 50%;
+        transform: translate(-50%, 20px);
+        background: #0b0b0b;
+        border: 1px solid var(--gold);
+        color: #fff;
+        padding: 0.9rem 1.2rem;
+        border-radius: 14px;
+        box-shadow: 0 20px 60px -10px rgba(255, 215, 0, 0.4);
+        opacity: 0;
+        transition: all 0.35s ease;
+        z-index: 200;
+        font-weight: 500;
+      }
+      .toast.show {
+        opacity: 1;
+        transform: translate(-50%, 0);
+      }
+
+      /* Floating input */
+      .fld {
+        position: relative;
+      }
+      .fld input,
+      .fld textarea {
+        width: 100%;
+        background: transparent;
+        color: #fff;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 14px;
+        padding: 1.1rem 1rem 0.6rem;
+        outline: none;
+        transition: all 0.25s;
+      }
+      .fld textarea {
+        min-height: 120px;
+        padding-top: 1.4rem;
+      }
+      .fld label {
+        position: absolute;
+        left: 1rem;
+        top: 1rem;
+        color: #8a8a90;
+        pointer-events: none;
+        transition: all 0.2s ease;
+        background: transparent;
+        font-size: 0.95rem;
+      }
+      .fld input:focus,
+      .fld textarea:focus,
+      .fld input:not(:placeholder-shown),
+      .fld textarea:not(:placeholder-shown) {
+        border-color: var(--gold);
+        box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.15);
+      }
+      .fld input:focus + label,
+      .fld textarea:focus + label,
+      .fld input:not(:placeholder-shown) + label,
+      .fld textarea:not(:placeholder-shown) + label {
+        top: 0.35rem;
+        left: 0.85rem;
+        font-size: 0.7rem;
+        color: var(--gold);
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+
+      /* Progress */
+      .progress {
+        height: 6px;
+        background: rgba(255, 255, 255, 0.08);
+        border-radius: 999px;
+        overflow: hidden;
+      }
+      .progress > div {
+        height: 100%;
+        background: linear-gradient(90deg, #ffe55c, #ffd700, #b58900);
+        box-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
+        transition: width 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+
+      /* Choice card */
+      .choice {
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 20px;
+        padding: 1.4rem;
+        background: linear-gradient(180deg, #0c0c0d, #060606);
+        cursor: pointer;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+      }
+      .choice:hover {
+        border-color: var(--gold);
+        transform: translateY(-4px);
+      }
+      .choice.selected {
+        border-color: var(--gold);
+        box-shadow:
+          0 0 0 2px var(--gold),
+          0 20px 60px -20px rgba(255, 215, 0, 0.5);
+      }
+      .choice .ico {
+        width: 56px;
+        height: 56px;
+        border-radius: 14px;
+        display: grid;
+        place-items: center;
+        background: rgba(255, 215, 0, 0.08);
+        color: var(--gold);
+        margin-bottom: 0.9rem;
+      }
+
+      /* Map */
+      .map {
+        position: relative;
+        height: 340px;
+        border-radius: 22px;
+        overflow: hidden;
+        border: 1px solid rgba(255, 215, 0, 0.25);
+        background:
+          radial-gradient(
+            circle at 40% 40%,
+            rgba(255, 215, 0, 0.15),
+            transparent 40%
+          ),
+          linear-gradient(180deg, #0a0a0a, #040404);
+      }
+      .map::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image:
+          linear-gradient(rgba(255, 215, 0, 0.1) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255, 215, 0, 0.1) 1px, transparent 1px);
+        background-size: 36px 36px;
+        mask-image: radial-gradient(
+          circle at 50% 50%,
+          black 40%,
+          transparent 80%
+        );
+      }
+      .map .pin {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -100%);
+        color: var(--gold);
+        filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.8));
+      }
+      .map .pulse {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 80px;
+        height: 80px;
+        border-radius: 999px;
+        border: 2px solid var(--gold);
+        opacity: 0.6;
+        transform: translate(-50%, -50%);
+        animation: pulse 2s infinite;
+      }
+      @keyframes pulse {
+        0% {
+          transform: translate(-50%, -50%) scale(0.4);
+          opacity: 0.8;
+        }
+        100% {
+          transform: translate(-50%, -50%) scale(1.6);
+          opacity: 0;
+        }
+      }
+
+      /* Reveal */
+      .reveal {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      /* Mobile menu */
+      .mm {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.98);
+        z-index: 80;
+        transform: translateX(100%);
+        transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+        display: flex;
+        flex-direction: column;
+        padding: 6rem 2rem 2rem;
+      }
+      .mm.open {
+        transform: translateX(0);
+      }
+      .mm a {
+        font-family: "Syne";
+        font-size: 2rem;
+        padding: 0.8rem 0;
+        color: #fff;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      }
+      .mm a:hover {
+        color: var(--gold);
+      }
+
+      /* FAQ */
+      details.faq {
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 16px;
+        padding: 1rem 1.2rem;
+        background: #080808;
+        transition: border-color 0.3s;
+      }
+      details.faq[open] {
+        border-color: var(--gold);
+      }
+      details.faq summary {
+        cursor: pointer;
+        list-style: none;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-weight: 600;
+      }
+      details.faq summary::-webkit-details-marker {
+        display: none;
+      }
+      details.faq summary::after {
+        content: "+";
+        color: var(--gold);
+        font-size: 1.4rem;
+        transition: transform 0.3s;
+      }
+      details.faq[open] summary::after {
+        transform: rotate(45deg);
+      }
+      details.faq p {
+        color: #a3a3a8;
+        margin-top: 0.7rem;
+      }
+
+      /* Stat card */
+      .stat {
+        padding: 1.2rem 1rem;
+        border-radius: 18px;
+        border: 1px solid rgba(255, 215, 0, 0.15);
+        background: linear-gradient(
+          180deg,
+          rgba(255, 215, 0, 0.05),
+          transparent
+        );
+      }
+      .stat .n {
+        font-family: "Syne";
+        font-size: 2.4rem;
+        font-weight: 800;
+        color: var(--gold);
+      }
+
+      /* Particle canvas */
+      #particles {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        z-index: 0;
+      }
+
+      /* Hero image fallback */
+      .hero-portrait {
+        background:
+          radial-gradient(
+            circle at 30% 20%,
+            rgba(255, 215, 0, 0.3),
+            transparent 50%
+          ),
+          linear-gradient(135deg, #1a1a1a, #000);
+      }
+
+      /* Footer */
+      footer a {
+        color: #8a8a90;
+      }
+      footer a:hover {
+        color: var(--gold);
+      }
+
+      @media (max-width: 768px) {
+        .hero-title {
+          font-size: 14vw !important;
+          line-height: 0.95 !important;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-black text-white">
+    <!-- HEADER -->
+    <header class="glass fixed top-0 inset-x-0 z-50">
+      <div
+        class="max-w-7xl mx-auto px-5 md:px-8 h-16 flex items-center justify-between"
+      >
+        <a
+          href="#/"
+          data-route="/"
+          class="flex items-center gap-3 group"
+          aria-label="VFIT LEGACY home"
+        >
+          <img
+            src="gym.jpg"
+            alt="VFIT LEGACY logo"
+            class="h-10 w-10 rounded-md object-cover ring-1 ring-gold/40 group-hover:ring-gold transition"
+            onerror="this.style.display = 'none'"
+          />
+          <span
+            class="font-display font-extrabold tracking-tight text-white text-lg"
+            >VFIT <span class="text-gold-grad">LEGACY</span></span
+          >
+        </a>
+        <nav class="hidden md:flex items-center gap-8" aria-label="Primary">
+          <a href="#/" data-route="/" class="nav-link" data-text="Home"></a>
+          <a
+            href="#/transformations"
+            data-route="/transformations"
+            class="nav-link"
+            data-text="Transformations"
+          ></a>
+          <a
+            href="#/services"
+            data-route="/services"
+            class="nav-link"
+            data-text="Services"
+          ></a>
+          <a
+            href="#/coaching"
+            data-route="/coaching"
+            class="nav-link"
+            data-text="Coaching"
+          ></a>
+          <a
+            href="#/contact"
+            data-route="/contact"
+            class="nav-link"
+            data-text="Contact"
+          ></a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a
+            href="#/coaching"
+            data-route="/coaching"
+            class="hidden md:inline-flex btn-gold text-sm !py-2 !px-4"
+            >Apply Now</a
+          >
+          <button
+            id="hbtn"
+            class="md:hidden hburger"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile menu -->
+    <div
+      id="mm"
+      class="mm md:hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Mobile navigation"
+    >
+      <a href="#/" data-route="/">Home</a>
+      <a href="#/transformations" data-route="/transformations"
+        >Transformations</a
+      >
+      <a href="#/services" data-route="/services">Services</a>
+      <a href="#/coaching" data-route="/coaching">Coaching</a>
+      <a href="#/contact" data-route="/contact">Contact</a>
+      <a href="#/coaching" data-route="/coaching" class="btn-gold mt-6 w-fit"
+        >Apply Now →</a
+      >
+    </div>
+
+    <main class="pt-16">
+      <!-- ============================ PAGE 1: HOME ============================ -->
+      <section id="page-home" class="page active">
+        <!-- HERO -->
+        <div
+          class="relative overflow-hidden grid-bg noise min-h-[92vh] flex items-center"
+        >
+          <canvas id="particles" aria-hidden="true"></canvas>
+          <div
+            class="max-w-7xl mx-auto px-5 md:px-8 py-24 grid md:grid-cols-12 gap-10 items-center relative z-10"
+          >
+            <div class="md:col-span-7">
+              <div
+                class="reveal inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-gold/40 text-gold text-xs font-semibold tracking-widest"
+              >
+                <span
+                  class="w-1.5 h-1.5 rounded-full bg-gold animate-pulse"
+                ></span>
+                ELITE ONLINE COACHING · EST. LEGACY
+              </div>
+              <h1
+                class="hero-title reveal font-display font-extrabold text-white mt-6 text-[7vw] leading-[.95] tracking-tight"
+              >
+                BUILD YOUR<br />
+                <span class="text-gold-grad">LEGACY.</span><br />
+                DEFY LIMITS.
+              </h1>
+              <p class="reveal mt-6 text-white/70 max-w-xl text-lg">
+                A next-generation coaching studio engineering physique
+                transformations through precision nutrition, hypertrophy science
+                and 24/7 accountability.
+              </p>
+              <div class="reveal mt-8 flex flex-wrap gap-3">
+                <a
+                  href="#/coaching"
+                  data-route="/coaching"
+                  class="btn-gold magnet"
+                  >START YOUR TRANSFORMATION →</a
+                >
+                <a
+                  href="#/transformations"
+                  data-route="/transformations"
+                  class="btn-ghost"
+                  >See Real Results</a
+                >
+              </div>
+
+              <div class="reveal mt-10 grid grid-cols-3 gap-3 max-w-lg">
+                <div class="stat">
+                  <div class="n" data-count="500">0</div>
+                  <div class="text-xs text-white/60 uppercase tracking-widest">
+                    Transformations
+                  </div>
+                </div>
+                <div class="stat">
+                  <div class="n" data-count="1200">0</div>
+                  <div class="text-xs text-white/60 uppercase tracking-widest">
+                    Active Legends
+                  </div>
+                </div>
+                <div class="stat">
+                  <div class="n" data-count="98">0</div>
+                  <div class="text-xs text-white/60 uppercase tracking-widest">
+                    % Retention
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="md:col-span-5 relative">
+              <div
+                class="tilt glow-card overflow-hidden aspect-[4/5] hero-portrait"
+                data-tilt
+              >
+                <img
+                  src="body.jpg"
+                  alt="VFIT LEGACY athlete on the natural bodybuilding stage"
+                  class="w-full h-full object-cover tilt-inner"
+                  onerror="this.style.display = 'none'"
+                />
+                <div
+                  class="absolute inset-x-0 bottom-0 p-5 bg-gradient-to-t from-black to-transparent tilt-inner"
+                >
+                  <div class="text-xs tracking-[.2em] text-gold">
+                    STAGE READY · CHAMPION LEVEL
+                  </div>
+                  <div class="font-display text-2xl mt-1">
+                    Natural Bodybuilding · Northern Classic Open
+                  </div>
+                </div>
+              </div>
+              <div
+                class="absolute -bottom-6 -left-6 hidden md:block glow-card p-4 w-64"
+                data-tilt
+              >
+                <div class="text-xs text-white/60">LIVE COACHING</div>
+                <div class="font-display text-lg">24/7 Direct Access</div>
+                <div class="text-gold text-sm mt-1">● Coach Online</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- STRIP -->
+        <div class="border-y border-white/5 py-6 overflow-hidden">
+          <div
+            class="marquee flex gap-14 text-white/40 font-display text-2xl whitespace-nowrap"
+          >
+            <span>DISCIPLINE</span><span class="text-gold">✦</span
+            ><span>HYPERTROPHY</span><span class="text-gold">✦</span>
+            <span>NUTRITION</span><span class="text-gold">✦</span
+            ><span>MINDSET</span><span class="text-gold">✦</span>
+            <span>LEGACY</span><span class="text-gold">✦</span
+            ><span>DISCIPLINE</span><span class="text-gold">✦</span>
+            <span>HYPERTROPHY</span><span class="text-gold">✦</span
+            ><span>NUTRITION</span><span class="text-gold">✦</span>
+            <span>MINDSET</span><span class="text-gold">✦</span
+            ><span>LEGACY</span><span class="text-gold">✦</span>
+          </div>
+        </div>
+
+        <!-- PILLARS -->
+        <section class="max-w-7xl mx-auto px-5 md:px-8 py-24">
+          <div class="flex items-end justify-between gap-8 flex-wrap reveal">
+            <div>
+              <div class="text-gold text-xs tracking-[.25em] font-bold">
+                THE VFIT SYSTEM
+              </div>
+              <h2 class="font-display text-4xl md:text-6xl mt-3">
+                Every rep.
+                <span class="text-gold-grad">Every gram.</span> Engineered.
+              </h2>
+            </div>
+            <p class="text-white/60 max-w-md">
+              We don't sell programs. We architect physiques through a
+              proprietary framework refined across 500+ transformations.
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-6 mt-12">
+            <article class="glow-card p-7 tilt reveal" data-tilt>
+              <div
+                class="w-12 h-12 rounded-xl bg-gold/10 text-gold grid place-items-center tilt-inner"
+              >
+                01
+              </div>
+              <h3 class="font-display text-2xl mt-5 tilt-inner">
+                Precision Nutrition
+              </h3>
+              <p class="text-white/60 mt-3 tilt-inner">
+                Fully personalized macros, meal architecture and metabolic
+                tracking calibrated weekly.
+              </p>
+            </article>
+            <article class="glow-card p-7 tilt reveal" data-tilt>
+              <div
+                class="w-12 h-12 rounded-xl bg-gold/10 text-gold grid place-items-center tilt-inner"
+              >
+                02
+              </div>
+              <h3 class="font-display text-2xl mt-5 tilt-inner">
+                Hypertrophy Training
+              </h3>
+              <p class="text-white/60 mt-3 tilt-inner">
+                Split programming, mechanical tension prescriptions and
+                progression audits.
+              </p>
+            </article>
+            <article class="glow-card p-7 tilt reveal" data-tilt>
+              <div
+                class="w-12 h-12 rounded-xl bg-gold/10 text-gold grid place-items-center tilt-inner"
+              >
+                03
+              </div>
+              <h3 class="font-display text-2xl mt-5 tilt-inner">
+                24/7 Coaching
+              </h3>
+              <p class="text-white/60 mt-3 tilt-inner">
+                Direct-line WhatsApp access, weekly video reviews and mindset
+                coaching.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="relative py-24">
+          <div class="max-w-5xl mx-auto px-5 md:px-8 text-center">
+            <h2 class="font-display text-4xl md:text-6xl reveal">
+              Your body is the <span class="text-gold-grad">receipt</span> of
+              your discipline.
+            </h2>
+            <p class="text-white/60 mt-5 reveal">
+              Applications close weekly. Only 20 new athletes accepted per
+              month.
+            </p>
+            <div class="mt-8 reveal">
+              <a
+                href="#/coaching"
+                data-route="/coaching"
+                class="btn-gold magnet"
+                >CLAIM YOUR SPOT →</a
+              >
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- ============================ PAGE 2: TRANSFORMATIONS ============================ -->
+      <section id="page-transformations" class="page">
+        <div class="max-w-7xl mx-auto px-5 md:px-8 pt-20 pb-24">
+          <div class="reveal">
+            <div class="text-gold text-xs tracking-[.25em] font-bold">
+              CLIENT TRANSFORMATIONS
+            </div>
+            <h1 class="font-display text-5xl md:text-7xl mt-3">
+              Real bodies. <span class="text-gold-grad">Real receipts.</span>
+            </h1>
+            <p class="text-white/60 mt-4 max-w-2xl">
+              Drag the slider. Compare the discipline. These are unedited
+              before/after physiques from athletes coached inside the VFIT
+              LEGACY system.
+            </p>
+          </div>
+
+          <div class="grid lg:grid-cols-2 gap-8 mt-12">
+            <!-- BA 1 -->
+            <div class="reveal">
+              <div class="ba tilt aspect-[4/3] glow-card" data-tilt data-ba>
+                <img
+                  src="before after 1.jpg"
+                  alt="Client transformation before"
+                />
+                <div class="after">
+                  <img
+                    src="before after 1.jpg"
+                    alt="Client transformation after"
+                    style="object-position: right"
+                  />
+                </div>
+                <span class="badge left">BEFORE</span>
+                ><span class="badge right">AFTER</span>
+                <div class="handle"></div>
+                <div class="knob" aria-label="Drag to compare">⇔</div>
+              </div>
+              <div class="mt-4 flex items-center justify-between">
+                <div>
+                  <div class="font-display text-xl">Karan · 16 Weeks</div>
+                  <div class="text-white/60 text-sm">
+                    Fat loss + full body recomposition
+                  </div>
+                </div>
+                <div class="text-gold text-sm">-14kg · +Definition</div>
+              </div>
+            </div>
+
+            <!-- BA 2 -->
+            <div class="reveal">
+              <div class="ba tilt aspect-[4/3] glow-card" data-tilt data-ba>
+                <img
+                  src="before after 2.jpg"
+                  alt="Client muscle gain before"
+                />
+                <div class="after">
+                  <img
+                    src="before after 2.jpg"
+                    alt="Client muscle gain after"
+                    style="object-position: right"
+                  />
+                </div>
+                <span class="badge left">BEFORE</span
+                ><span class="badge right">AFTER</span>
+                <div class="handle"></div>
+                <div class="knob" aria-label="Drag to compare">⇔</div>
+              </div>
+              <div class="mt-4 flex items-center justify-between">
+                <div>
+                  <div class="font-display text-xl">Aarav · 24 Weeks</div>
+                  <div class="text-white/60 text-sm">
+                    Hypertrophy · lean mass build
+                  </div>
+                </div>
+                <div class="text-gold text-sm">+11kg lean · -4% BF</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Featured stage -->
+          <div class="mt-16 grid lg:grid-cols-5 gap-8 items-center reveal">
+            <div class="lg:col-span-3">
+              <div
+                class="tilt glow-card overflow-hidden rounded-3xl aspect-[4/5] max-h-[640px]"
+                style="
+                  border: 1px solid var(--gold);
+                  box-shadow: 0 0 60px -10px rgba(255, 215, 0, 0.35);
+                "
+                data-tilt
+              >
+                <img
+                  src="body.jpg"
+                  alt="VFIT LEGACY head coach on the natural bodybuilding stage"
+                  class="w-full h-full object-cover tilt-inner"
+                />
+              </div>
+            </div>
+            <div class="lg:col-span-2">
+              <div class="text-gold text-xs tracking-[.25em] font-bold">
+                STAGE SHOWCASE
+              </div>
+              <h2 class="font-display text-4xl md:text-5xl mt-3">
+                Master-level
+                <span class="text-gold-grad">natural</span> physique.
+              </h2>
+              <p class="text-white/60 mt-4">
+                Coaching from a competitor who's stood on the Northern Classic
+                National Open stage. Every method taught inside VFIT LEGACY has
+                been battle-tested on the podium.
+              </p>
+              <ul class="mt-6 space-y-2 text-white/80">
+                <li class="flex gap-2">
+                  <span class="text-gold">✦</span> Champion-level prep protocols
+                </li>
+                <li class="flex gap-2">
+                  <span class="text-gold">✦</span> Peak-week engineering
+                </li>
+                <li class="flex gap-2">
+                  <span class="text-gold">✦</span> Stage presentation coaching
+                </li>
+              </ul>
+              <a
+                href="#/coaching"
+                data-route="/coaching"
+                class="btn-gold mt-8 magnet"
+                >Train Under a Champion</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ PAGE 3: SERVICES ============================ -->
+      <section id="page-services" class="page">
+        <div class="max-w-7xl mx-auto px-5 md:px-8 pt-20 pb-24">
+          <div class="reveal text-center max-w-3xl mx-auto">
+            <div class="text-gold text-xs tracking-[.25em] font-bold">
+              PROGRAMS & TRAINING
+            </div>
+            <h1 class="font-display text-5xl md:text-7xl mt-3">
+              Pick your <span class="text-gold-grad">weapon.</span>
+            </h1>
+            <p class="text-white/60 mt-4">
+              Three signature systems. One outcome — a physique that speaks
+              before you do.
+            </p>
+          </div>
+
+          <div class="grid lg:grid-cols-3 gap-6 mt-14">
+            <!-- Card 1 -->
+            <article class="glow-card tilt p-7 flex flex-col reveal" data-tilt>
+              <div class="tilt-inner">
+                <div class="text-xs tracking-[.25em] text-white/60">
+                  FAT LOSS
+                </div>
+                <h3 class="font-display text-3xl mt-2">Legacy Shred</h3>
+                <div class="mt-4 flex items-baseline gap-1">
+                  <span class="font-display text-4xl text-gold-grad">$149</span
+                  ><span class="text-white/50">/mo</span>
+                </div>
+                <p class="text-white/60 mt-3">
+                  Aggressive but sustainable cutting protocol built for visible
+                  definition in 12 weeks.
+                </p>
+                <ul class="mt-6 space-y-2 text-white/80 text-sm">
+                  <li>✦ Personalized nutrition & macros</li>
+                  <li>✦ 4-day custom workout schedule</li>
+                  <li>✦ Weekly check-ins & progress audits</li>
+                  <li>✦ Cardio + step programming</li>
+                  <li>✦ WhatsApp coach access</li>
+                </ul>
+              </div>
+              <a
+                href="#/coaching"
+                data-route="/coaching"
+                class="btn-ghost mt-8 tilt-inner"
+                >Start Shred →</a
+              >
+            </article>
+
+            <!-- Card 2 featured -->
+            <article
+              class="glow-card tilt p-7 flex flex-col reveal relative"
+              data-tilt
+              style="
+                border-color: var(--gold);
+                box-shadow: 0 0 50px -10px rgba(255, 215, 0, 0.4);
+              "
+            >
+              <span
+                class="absolute -top-3 left-1/2 -translate-x-1/2 bg-gold text-black text-xs font-bold px-3 py-1 rounded-full"
+                >MOST POPULAR</span
+              >
+              <div class="tilt-inner">
+                <div class="text-xs tracking-[.25em] text-gold">
+                  MUSCLE BUILD
+                </div>
+                <h3 class="font-display text-3xl mt-2">
+                  Hypertrophy Blueprint
+                </h3>
+                <div class="mt-4 flex items-baseline gap-1">
+                  <span class="font-display text-4xl text-gold-grad">$229</span
+                  ><span class="text-white/50">/mo</span>
+                </div>
+                <p class="text-white/60 mt-3">
+                  Scientific muscle building — mechanical tension, periodization
+                  and full stack recovery.
+                </p>
+                <ul class="mt-6 space-y-2 text-white/80 text-sm">
+                  <li>✦ Custom hypertrophy split (5–6 days)</li>
+                  <li>✦ Personalized nutrition & lean bulking</li>
+                  <li>✦ Weekly form reviews (video)</li>
+                  <li>✦ Supplement protocol</li>
+                  <li>✦ 24/7 direct coach access</li>
+                </ul>
+              </div>
+              <a
+                href="#/coaching"
+                data-route="/coaching"
+                class="btn-gold mt-8 tilt-inner"
+                >Build the Blueprint →</a
+              >
+            </article>
+
+            <!-- Card 3 -->
+            <article class="glow-card tilt p-7 flex flex-col reveal" data-tilt>
+              <div class="tilt-inner">
+                <div class="text-xs tracking-[.25em] text-white/60">
+                  MENTORSHIP
+                </div>
+                <h3 class="font-display text-3xl mt-2">
+                  1-on-1 Elite Mentorship
+                </h3>
+                <div class="mt-4 flex items-baseline gap-1">
+                  <span class="font-display text-4xl text-gold-grad">$499</span
+                  ><span class="text-white/50">/mo</span>
+                </div>
+                <p class="text-white/60 mt-3">
+                  Highest tier. Direct mentorship for competitors and athletes
+                  chasing stage-level physiques.
+                </p>
+                <ul class="mt-6 space-y-2 text-white/80 text-sm">
+                  <li>✦ Weekly 1:1 video calls</li>
+                  <li>✦ Fully personalized nutrition + workouts</li>
+                  <li>✦ Competition prep & peak week</li>
+                  <li>✦ Mindset & discipline coaching</li>
+                  <li>✦ 24/7 priority WhatsApp line</li>
+                </ul>
+              </div>
+              <a
+                href="#/coaching"
+                data-route="/coaching"
+                class="btn-ghost mt-8 tilt-inner"
+                >Apply for Mentorship →</a
+              >
+            </article>
+          </div>
+
+          <!-- Comparison strip -->
+          <div class="mt-20 glow-card p-8 reveal">
+            <div class="grid md:grid-cols-4 gap-6 items-center">
+              <div>
+                <div class="font-display text-2xl">All programs include</div>
+                <p class="text-white/60 text-sm mt-2">
+                  Coach-crafted, athlete-approved.
+                </p>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-gold text-xl">✦</span>
+                <div>
+                  <div class="font-semibold">Nutrition Plan</div>
+                  <div class="text-white/60 text-sm">
+                    Meals built around your life
+                  </div>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-gold text-xl">✦</span>
+                <div>
+                  <div class="font-semibold">Workout System</div>
+                  <div class="text-white/60 text-sm">
+                    Progressed weekly, not guessed
+                  </div>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-gold text-xl">✦</span>
+                <div>
+                  <div class="font-semibold">24/7 Access</div>
+                  <div class="text-white/60 text-sm">
+                    Your coach in your pocket
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ PAGE 4: COACHING FORM ============================ -->
+      <section id="page-coaching" class="page">
+        <div class="max-w-3xl mx-auto px-5 md:px-8 pt-20 pb-24">
+          <div class="text-center reveal">
+            <div class="text-gold text-xs tracking-[.25em] font-bold">
+              ONLINE COACHING · APPLICATION
+            </div>
+            <h1 class="font-display text-5xl md:text-6xl mt-3">
+              Your <span class="text-gold-grad">assessment.</span>
+            </h1>
+            <p class="text-white/60 mt-3">
+              3 quick steps. Then we'll design your path.
+            </p>
+          </div>
+
+          <div class="mt-10">
+            <div class="flex justify-between text-xs text-white/60 mb-2">
+              <span id="progLabel">Step 1 of 3</span>
+              <span id="progPct">33%</span>
+            </div>
+            <div class="progress">
+              <div id="progBar" style="width: 33%"></div>
+            </div>
+          </div>
+
+          <form id="intakeForm" class="mt-10 glow-card p-6 md:p-10" novalidate>
+            <!-- Step 1 -->
+            <div class="step" data-step="1">
+              <h2 class="font-display text-2xl md:text-3xl">
+                What is your main fitness objective?
+              </h2>
+              <div class="grid md:grid-cols-3 gap-4 mt-6">
+                <label class="choice" data-choice="goal" data-value="Fat Loss">
+                  <div class="ico">
+                    <svg
+                      width="26"
+                      height="26"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                    >
+                      <path d="M12 3v18M5 12h14" />
+                    </svg>
+                  </div>
+                  <div class="font-display text-xl">Fat Loss</div>
+                  <div class="text-white/60 text-sm mt-1">
+                    Lean out, lose the fluff.
+                  </div>
+                  <input
+                    type="radio"
+                    name="goal"
+                    value="Fat Loss"
+                    class="sr-only"
+                    required
+                  />
+                </label>
+                <label
+                  class="choice"
+                  data-choice="goal"
+                  data-value="Muscle Gain"
+                >
+                  <div class="ico">
+                    <svg
+                      width="26"
+                      height="26"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                    >
+                      <path d="M4 10h4v4H4zM16 10h4v4h-4zM8 12h8" />
+                    </svg>
+                  </div>
+                  <div class="font-display text-xl">Muscle Gain</div>
+                  <div class="text-white/60 text-sm mt-1">
+                    Build lean, dense mass.
+                  </div>
+                  <input
+                    type="radio"
+                    name="goal"
+                    value="Muscle Gain"
+                    class="sr-only"
+                  />
+                </label>
+                <label class="choice" data-choice="goal" data-value="Recomp">
+                  <div class="ico">
+                    <svg
+                      width="26"
+                      height="26"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                    >
+                      <path d="M4 12a8 8 0 0116 0M20 12a8 8 0 01-16 0" />
+                    </svg>
+                  </div>
+                  <div class="font-display text-xl">Recomp</div>
+                  <div class="text-white/60 text-sm mt-1">
+                    Build muscle, drop fat.
+                  </div>
+                  <input
+                    type="radio"
+                    name="goal"
+                    value="Recomp"
+                    class="sr-only"
+                  />
+                </label>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="step hidden" data-step="2">
+              <h2 class="font-display text-2xl md:text-3xl">
+                Current fitness experience?
+              </h2>
+              <div class="grid md:grid-cols-3 gap-4 mt-6">
+                <label class="choice" data-choice="level" data-value="Beginner">
+                  <div class="ico">🌱</div>
+                  <div class="font-display text-xl">Beginner</div>
+                  <div class="text-white/60 text-sm mt-1">
+                    &lt; 1 year lifting
+                  </div>
+                  <input
+                    type="radio"
+                    name="level"
+                    value="Beginner"
+                    class="sr-only"
+                  />
+                </label>
+                <label
+                  class="choice"
+                  data-choice="level"
+                  data-value="Intermediate"
+                >
+                  <div class="ico">⚡</div>
+                  <div class="font-display text-xl">Intermediate</div>
+                  <div class="text-white/60 text-sm mt-1">
+                    1–3 years lifting
+                  </div>
+                  <input
+                    type="radio"
+                    name="level"
+                    value="Intermediate"
+                    class="sr-only"
+                  />
+                </label>
+                <label class="choice" data-choice="level" data-value="Advanced">
+                  <div class="ico">🔥</div>
+                  <div class="font-display text-xl">Advanced</div>
+                  <div class="text-white/60 text-sm mt-1">
+                    3+ years / competitor
+                  </div>
+                  <input
+                    type="radio"
+                    name="level"
+                    value="Advanced"
+                    class="sr-only"
+                  />
+                </label>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="step hidden" data-step="3">
+              <h2 class="font-display text-2xl md:text-3xl">Your details</h2>
+              <div class="mt-6 grid gap-4">
+                <div class="fld">
+                  <input
+                    name="name"
+                    id="name"
+                    placeholder=" "
+                    required
+                    autocomplete="name"
+                  /><label for="name">Full Name</label>
+                </div>
+                <div class="fld">
+                  <input
+                    name="email"
+                    id="email"
+                    type="email"
+                    placeholder=" "
+                    required
+                    autocomplete="email"
+                  /><label for="email">Email Address</label>
+                </div>
+                <div class="fld">
+                  <input
+                    name="insta"
+                    id="insta"
+                    placeholder=" "
+                    autocomplete="off"
+                  /><label for="insta">Instagram Handle</label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Nav -->
+            <div class="flex items-center justify-between mt-10">
+              <button type="button" id="prevBtn" class="btn-ghost" disabled>
+                ← Back
+              </button>
+              <button type="button" id="nextBtn" class="btn-gold magnet">
+                Continue →
+              </button>
+              <button
+                type="submit"
+                id="submitBtn"
+                class="btn-gold magnet hidden"
+              >
+                Submit Application
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- ============================ PAGE 5: CONTACT ============================ -->
+      <section id="page-contact" class="page">
+        <div class="max-w-7xl mx-auto px-5 md:px-8 pt-20 pb-24">
+          <div class="reveal">
+            <div class="text-gold text-xs tracking-[.25em] font-bold">
+              CONTACT & LOCATION
+            </div>
+            <h1 class="font-display text-5xl md:text-7xl mt-3">
+              Let's <span class="text-gold-grad">talk.</span>
+            </h1>
+            <p class="text-white/60 mt-4 max-w-xl">
+              Questions before you apply? Send a message — we respond within 12
+              hours.
+            </p>
+          </div>
+
+          <div class="grid lg:grid-cols-2 gap-8 mt-12">
+            <form
+              id="contactForm"
+              class="glow-card p-6 md:p-8 reveal"
+              novalidate
+            >
+              <div class="grid gap-4">
+                <div class="fld">
+                  <input
+                    name="cname"
+                    id="cname"
+                    placeholder=" "
+                    required
+                  /><label for="cname">Your Name</label>
+                </div>
+                <div class="fld">
+                  <input
+                    name="cemail"
+                    id="cemail"
+                    type="email"
+                    placeholder=" "
+                    required
+                  /><label for="cemail">Email</label>
+                </div>
+                <div class="fld">
+                  <textarea
+                    name="cmsg"
+                    id="cmsg"
+                    placeholder=" "
+                    required
+                  ></textarea
+                  ><label for="cmsg">How can we help?</label>
+                </div>
+                <button type="submit" class="btn-gold magnet self-start">
+                  Send Message →
+                </button>
+              </div>
+            </form>
+
+            <div class="reveal">
+              <div class="map" aria-label="VFIT LEGACY location">
+                <div class="pulse"></div>
+                <svg
+                  class="pin"
+                  width="36"
+                  height="48"
+                  viewBox="0 0 24 32"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M12 0C5.4 0 0 5.4 0 12c0 9 12 20 12 20s12-11 12-20c0-6.6-5.4-12-12-12zm0 16.5a4.5 4.5 0 110-9 4.5 4.5 0 010 9z"
+                  />
+                </svg>
+              </div>
+              <div class="mt-6 grid grid-cols-2 gap-4">
+                <div class="glow-card p-5">
+                  <div class="text-xs text-white/60">STUDIO</div>
+                  <div class="font-display text-lg mt-1">Toronto, ON</div>
+                  <div class="text-white/60 text-sm">By appointment only</div>
+                </div>
+                <div class="glow-card p-5">
+                  <div class="text-xs text-white/60">HOURS</div>
+                  <div class="font-display text-lg mt-1">05:00 – 23:00</div>
+                  <div class="text-white/60 text-sm">All 7 days</div>
+                </div>
+              </div>
+
+              <div class="mt-6 flex items-center gap-3">
+                <a href="#" aria-label="Instagram" class="btn-ghost !p-3"
+                  ><svg
+                    width="20"
+                    height="20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="5" />
+                    <circle cx="12" cy="12" r="4" />
+                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" /></svg
+                ></a>
+                <a href="#" aria-label="TikTok" class="btn-ghost !p-3"
+                  ><svg
+                    width="20"
+                    height="20"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M20 8.5a6.5 6.5 0 01-4-1.4V16a6 6 0 11-6-6v3a3 3 0 103 3V2h3a4.5 4.5 0 004 4.5v2z"
+                    /></svg
+                ></a>
+                <a href="#" aria-label="YouTube" class="btn-ghost !p-3"
+                  ><svg
+                    width="20"
+                    height="20"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M23 12s0-4-.5-5.8a3 3 0 00-2.1-2.1C18.6 3.5 12 3.5 12 3.5s-6.6 0-8.4.6A3 3 0 001.5 6.2C1 8 1 12 1 12s0 4 .5 5.8a3 3 0 002.1 2.1C5.4 20.5 12 20.5 12 20.5s6.6 0 8.4-.6a3 3 0 002.1-2.1C23 16 23 12 23 12zM10 15.5v-7l6 3.5-6 3.5z"
+                    /></svg
+                ></a>
+                <a href="#" aria-label="WhatsApp" class="btn-ghost !p-3"
+                  ><svg
+                    width="20"
+                    height="20"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M20 3.9A11 11 0 002 20l-1 4 4-1a11 11 0 0015-19zm-8 17a9 9 0 01-4.6-1.3l-.3-.2-2.6.7.7-2.5-.2-.3A9 9 0 1112 20.9zm5-6.7c-.3-.1-1.6-.8-1.9-.9-.2-.1-.4-.1-.6.1-.2.3-.7.9-.8 1s-.3.1-.5 0a7.4 7.4 0 01-3.7-3.3c-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5s-.6-1.4-.8-2c-.2-.5-.4-.4-.6-.5H8c-.2 0-.5.1-.7.3s-1 1-1 2.3.9 2.7 1 2.9c.2.2 2 3 4.8 4.2 1.8.7 2.5.8 3.4.7.6-.1 1.6-.7 1.8-1.3s.2-1.2.2-1.3-.2-.2-.5-.3z"
+                    /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-16">
+            <h2 class="font-display text-3xl md:text-4xl reveal">
+              Frequently asked
+            </h2>
+            <div class="mt-6 grid gap-3 max-w-3xl">
+              <details class="faq">
+                <summary>Do I need a gym membership?</summary>
+                <p>
+                  Ideally yes — you'll get the fastest results in a fully
+                  equipped facility. We also offer home-based variations for
+                  every program.
+                </p>
+              </details>
+              <details class="faq">
+                <summary>How is coaching delivered?</summary>
+                <p>
+                  Through the VFIT app + WhatsApp. You get workouts, meal plans,
+                  video reviews and direct coach access.
+                </p>
+              </details>
+              <details class="faq">
+                <summary>Is there a minimum commitment?</summary>
+                <p>
+                  Programs run in 12-week blocks — the timeframe required to
+                  deliver visible, measurable change.
+                </p>
+              </details>
+              <details class="faq">
+                <summary>Do you coach women?</summary>
+                <p>
+                  Yes. Our programming is fully personalized regardless of
+                  gender or starting point.
+                </p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-white/5 bg-black">
+      <div
+        class="max-w-7xl mx-auto px-5 md:px-8 py-14 grid md:grid-cols-4 gap-10"
+      >
+        <div>
+          <div class="flex items-center gap-3">
+            <img
+              src="gym.jpg"
+              alt="VFIT LEGACY logo mark"
+              class="h-10 w-10 rounded-md object-cover ring-1 ring-gold/40"
+            />
+            <span class="font-display font-extrabold text-white"
+              >VFIT <span class="text-gold-grad">LEGACY</span></span
+            >
+          </div>
+          <p class="text-white/50 text-sm mt-4">
+            Elite online fitness coaching. Built for those who refuse to be
+            average.
+          </p>
+        </div>
+        <div>
+          <div class="text-white font-semibold mb-3">Explore</div>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#/" data-route="/">Home</a></li>
+            <li>
+              <a href="#/transformations" data-route="/transformations"
+                >Transformations</a
+              >
+            </li>
+            <li><a href="#/services" data-route="/services">Services</a></li>
+            <li><a href="#/coaching" data-route="/coaching">Coaching</a></li>
+            <li><a href="#/contact" data-route="/contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="text-white font-semibold mb-3">Legal</div>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Refund Policy</a></li>
+            <li><a href="#">Medical Disclaimer</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="text-white font-semibold mb-3">Follow</div>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">YouTube</a></li>
+            <li><a href="#">WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+      <div
+        class="border-t border-white/5 py-6 text-center text-xs text-white/40"
+      >
+        © <span id="year"></span> VFIT LEGACY. All rights reserved. Results are
+        individual and not guaranteed.
+      </div>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script>
+      /* ================= UTIL ================= */
+      const $ = (s, r = document) => r.querySelector(s);
+      const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      /* Split nav link letters */
+      $$(".nav-link").forEach((a) => {
+        const t = a.dataset.text || "";
+        a.innerHTML = t
+          .split("")
+          .map((c) => `<span class="l">${c === " " ? "&nbsp;" : c}</span>`)
+          .join("");
+      });
+
+      /* ================= ROUTING ================= */
+      const routes = {
+        "/": "page-home",
+        "/transformations": "page-transformations",
+        "/services": "page-services",
+        "/coaching": "page-coaching",
+        "/contact": "page-contact",
+      };
+      function navigate(path, { push = true } = {}) {
+        const id = routes[path] || "page-home";
+        const current = $(".page.active");
+        const next = document.getElementById(id);
+        if (!next || current === next) {
+          if (push) location.hash = "#" + path;
+          return;
+        }
+
+        gsap.to(current, {
+          opacity: 0,
+          scale: 0.98,
+          duration: 0.28,
+          ease: "power2.in",
+          onComplete: () => {
+            current.classList.remove("active");
+            next.classList.add("active");
+            gsap.set(next, { opacity: 0, scale: 1.01 });
+            gsap.to(next, {
+              opacity: 1,
+              scale: 1,
+              duration: 0.5,
+              ease: "power3.out",
+            });
+            const reveals = next.querySelectorAll(".reveal");
+            gsap.fromTo(
+              reveals,
+              { y: 24, opacity: 0 },
+              {
+                y: 0,
+                opacity: 1,
+                stagger: 0.06,
+                duration: 0.7,
+                ease: "power3.out",
+              },
+            );
+            window.scrollTo({ top: 0, behavior: "instant" });
+            ScrollTrigger.refresh();
+          },
+        });
+
+        if (push) location.hash = "#" + path;
+
+        // Aria-current
+        $$("a[data-route]").forEach((a) => {
+          if (a.dataset.route === path) a.setAttribute("aria-current", "page");
+          else a.removeAttribute("aria-current");
+        });
+      }
+      document.addEventListener("click", (e) => {
+        const a = e.target.closest("a[data-route]");
+        if (!a) return;
+        e.preventDefault();
+        navigate(a.dataset.route);
+        // close mobile
+        document.getElementById("mm").classList.remove("open");
+        document.getElementById("hbtn").classList.remove("open");
+        document.getElementById("hbtn").setAttribute("aria-expanded", "false");
+      });
+      window.addEventListener("hashchange", () => {
+        const p = location.hash.replace("#", "") || "/";
+        navigate(p, { push: false });
+      });
+      // Initial
+      window.addEventListener("DOMContentLoaded", () => {
+        const p = location.hash.replace("#", "") || "/";
+        if (p !== "/") navigate(p, { push: false });
+        else {
+          $$('a[data-route="/"]').forEach((a) =>
+            a.setAttribute("aria-current", "page"),
+          );
+        }
+      });
+
+      /* ================= MOBILE MENU ================= */
+      const hbtn = document.getElementById("hbtn");
+      const mm = document.getElementById("mm");
+      hbtn.addEventListener("click", () => {
+        const open = mm.classList.toggle("open");
+        hbtn.classList.toggle("open", open);
+        hbtn.setAttribute("aria-expanded", String(open));
+      });
+
+      /* ================= PARTICLES ================= */
+      (function () {
+        const c = document.getElementById("particles");
+        if (!c) return;
+        const ctx = c.getContext("2d");
+        let w,
+          h,
+          pts = [],
+          mouse = { x: -999, y: -999 };
+        function resize() {
+          const r = c.getBoundingClientRect();
+          w = c.width = r.width;
+          h = c.height = r.height;
+          pts = Array.from(
+            { length: Math.min(70, Math.floor((w * h) / 22000)) },
+            () => ({
+              x: Math.random() * w,
+              y: Math.random() * h,
+              vx: (Math.random() - 0.5) * 0.3,
+              vy: (Math.random() - 0.5) * 0.3,
+              r: Math.random() * 1.6 + 0.4,
+            }),
+          );
+        }
+        resize();
+        window.addEventListener("resize", resize);
+        c.parentElement.addEventListener("mousemove", (e) => {
+          const r = c.getBoundingClientRect();
+          mouse.x = e.clientX - r.left;
+          mouse.y = e.clientY - r.top;
+        });
+        function loop() {
+          ctx.clearRect(0, 0, w, h);
+          for (const p of pts) {
+            p.x += p.vx;
+            p.y += p.vy;
+            if (p.x < 0 || p.x > w) p.vx *= -1;
+            if (p.y < 0 || p.y > h) p.vy *= -1;
+            const dx = p.x - mouse.x,
+              dy = p.y - mouse.y,
+              d = Math.hypot(dx, dy);
+            if (d < 120) {
+              p.x += (dx / d) * 0.6;
+              p.y += (dy / d) * 0.6;
+            }
+            ctx.beginPath();
+            ctx.fillStyle = "rgba(255,215,0," + (0.35 + p.r * 0.15) + ")";
+            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          for (let i = 0; i < pts.length; i++)
+            for (let j = i + 1; j < pts.length; j++) {
+              const a = pts[i],
+                b = pts[j],
+                d = Math.hypot(a.x - b.x, a.y - b.y);
+              if (d < 110) {
+                ctx.strokeStyle = "rgba(255,215,0," + 0.1 * (1 - d / 110) + ")";
+                ctx.beginPath();
+                ctx.moveTo(a.x, a.y);
+                ctx.lineTo(b.x, b.y);
+                ctx.stroke();
+              }
+            }
+          requestAnimationFrame(loop);
+        }
+        loop();
+      })();
+
+      /* ================= COUNTERS ================= */
+      $$("[data-count]").forEach((el) => {
+        const target = +el.dataset.count;
+        ScrollTrigger.create({
+          trigger: el,
+          start: "top 85%",
+          once: true,
+          onEnter: () => {
+            const o = { n: 0 };
+            gsap.to(o, {
+              n: target,
+              duration: 1.6,
+              ease: "power2.out",
+              onUpdate: () => {
+                el.textContent =
+                  Math.floor(o.n).toLocaleString() + (target >= 100 ? "+" : "");
+              },
+            });
+          },
+        });
+      });
+
+      /* ================= 3D TILT ================= */
+      $$("[data-tilt]").forEach((el) => {
+        el.style.transformStyle = "preserve-3d";
+        el.addEventListener("mousemove", (e) => {
+          const r = el.getBoundingClientRect();
+          const x = (e.clientX - r.left) / r.width,
+            y = (e.clientY - r.top) / r.height;
+          const rx = (0.5 - y) * 10,
+            ry = (x - 0.5) * 12;
+          el.style.transform = `perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg)`;
+          el.style.setProperty("--mx", x * 100 + "%");
+          el.style.setProperty("--my", y * 100 + "%");
+        });
+        el.addEventListener("mouseleave", () => {
+          el.style.transform = "perspective(900px) rotateX(0) rotateY(0)";
+        });
+      });
+
+      /* ================= MAGNET BUTTONS ================= */
+      $$(".magnet").forEach((el) => {
+        el.addEventListener("mousemove", (e) => {
+          const r = el.getBoundingClientRect();
+          const x = e.clientX - (r.left + r.width / 2),
+            y = e.clientY - (r.top + r.height / 2);
+          gsap.to(el, {
+            x: x * 0.25,
+            y: y * 0.35,
+            duration: 0.4,
+            ease: "power3.out",
+          });
+        });
+        el.addEventListener("mouseleave", () =>
+          gsap.to(el, { x: 0, y: 0, duration: 0.5, ease: "elastic.out(1,.5)" }),
+        );
+      });
+
+      /* ================= BEFORE / AFTER ================= */
+      $$("[data-ba]").forEach((ba) => {
+        ba.style.setProperty("--pos", "50%");
+        let dragging = false;
+        const setPos = (clientX) => {
+          const r = ba.getBoundingClientRect();
+          let p = ((clientX - r.left) / r.width) * 100;
+          p = Math.max(0, Math.min(100, p));
+          ba.style.setProperty("--pos", p + "%");
+        };
+        const start = (e) => {
+          dragging = true;
+          setPos((e.touches ? e.touches[0] : e).clientX);
+        };
+        const move = (e) => {
+          if (!dragging) return;
+          setPos((e.touches ? e.touches[0] : e).clientX);
+        };
+        const end = () => (dragging = false);
+        ba.addEventListener("mousedown", start);
+        window.addEventListener("mousemove", move);
+        window.addEventListener("mouseup", end);
+        ba.addEventListener("touchstart", start, { passive: true });
+        window.addEventListener("touchmove", move, { passive: true });
+        window.addEventListener("touchend", end);
+      });
+
+      /* ================= FORM STEPS ================= */
+      (function () {
+        const form = document.getElementById("intakeForm");
+        if (!form) return;
+        let step = 1;
+        const total = 3;
+        const steps = $$(".step", form);
+        const prevBtn = $("#prevBtn"),
+          nextBtn = $("#nextBtn"),
+          submitBtn = $("#submitBtn");
+        const bar = $("#progBar"),
+          lbl = $("#progLabel"),
+          pct = $("#progPct");
+
+        $$(".choice", form).forEach((c) => {
+          c.addEventListener("click", () => {
+            const key = c.dataset.choice;
+            $$(`[data-choice="${key}"]`, form).forEach((x) =>
+              x.classList.remove("selected"),
+            );
+            c.classList.add("selected");
+            c.querySelector("input").checked = true;
+          });
+        });
+
+        function render() {
+          steps.forEach((s) =>
+            s.classList.toggle("hidden", +s.dataset.step !== step),
+          );
+          const p = Math.round((step / total) * 100);
+          bar.style.width = p + "%";
+          pct.textContent = p + "%";
+          lbl.textContent = `Step ${step} of ${total}`;
+          prevBtn.disabled = step === 1;
+          nextBtn.classList.toggle("hidden", step === total);
+          submitBtn.classList.toggle("hidden", step !== total);
+        }
+        function validate() {
+          if (step === 1)
+            return (
+              !!form.querySelector('input[name="goal"]:checked') ||
+              (toast("Pick a goal to continue"), false)
+            );
+          if (step === 2)
+            return (
+              !!form.querySelector('input[name="level"]:checked') ||
+              (toast("Pick your level"), false)
+            );
+          return true;
+        }
+        nextBtn.addEventListener("click", () => {
+          if (!validate()) return;
+          step = Math.min(total, step + 1);
+          render();
+        });
+        prevBtn.addEventListener("click", () => {
+          step = Math.max(1, step - 1);
+          render();
+        });
+        form.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const name = form.name.value.trim(),
+            email = form.email.value.trim();
+          if (!name || !email) {
+            toast("Fill your name and email");
+            return;
+          }
+          toast("✓ Application received — we'll reach out within 12h");
+          form.reset();
+          $$(".choice", form).forEach((c) => c.classList.remove("selected"));
+          step = 1;
+          render();
+        });
+        render();
+      })();
+
+      /* ================= CONTACT FORM ================= */
+      document
+        .getElementById("contactForm")
+        ?.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const f = e.target;
+          if (!f.cname.value || !f.cemail.value || !f.cmsg.value) {
+            toast("All fields are required");
+            return;
+          }
+          toast("✓ Message sent. Talk soon.");
+          f.reset();
+        });
+
+      /* ================= TOAST ================= */
+      let toastTimer;
+      function toast(msg) {
+        const t = document.getElementById("toast");
+        t.textContent = msg;
+        t.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => t.classList.remove("show"), 2800);
+      }
+
+      /* ================= SCROLL REVEALS ================= */
+      gsap.registerPlugin(ScrollTrigger);
+      $$(".reveal").forEach((el) => {
+        gsap.fromTo(
+          el,
+          { y: 30, opacity: 0 },
+          {
+            y: 0,
+            opacity: 1,
+            duration: 0.9,
+            ease: "power3.out",
+            scrollTrigger: { trigger: el, start: "top 88%" },
+          },
+        );
+      });
+    </script>
+  </body>
+</html>
